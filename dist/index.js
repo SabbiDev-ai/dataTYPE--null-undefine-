@@ -1,8 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-const fn = (massage) => {
-    console.log(massage);
-    // return massage;
-};
-console.log(fn("Some think went wrong"));
+let choclate = "Chocolate 80%";
+let name = "Name 5 Star, is it good?";
+let isTasty = true;
+if (typeof choclate === "string") {
+    console.log(choclate.toUpperCase(), name.toUpperCase(), isTasty);
+}
 //# sourceMappingURL=index.js.map
