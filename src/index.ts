@@ -1,5 +1,4 @@
 const fn = (massage: string): never => {
-    console.log(massage);
-    // return massage;
+    throw new Error(massage);
 };
 console.log(fn("Some think went wrong"));
